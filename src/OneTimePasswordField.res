@@ -1,6 +1,9 @@
 /** https://www.radix-ui.com/primitives/docs/components/one-time-password-field
 
-Radix ships this as `unstable_OneTimePasswordField`; its API may change between minor versions. */
+Radix ships this as `unstable_OneTimePasswordField`; its API may change between minor versions.
+
+To focus the field on mount, pass `autoFocus` to the first `Input`, not to `Root`. This needs radix-ui 1.10 or later;
+earlier versions ignore it. */
 
 module Root = {
   @module("radix-ui") @scope("unstable_OneTimePasswordField") @react.component
@@ -36,6 +39,7 @@ module Input = {
   external make: (
     ~index: int=?,
     ~onInvalidChange: string => unit=?,
+    ~autoFocus: bool=?,
     ~asChild: bool=?,
     ~className: string=?,
     ~style: ReactDOM.Style.t=?,

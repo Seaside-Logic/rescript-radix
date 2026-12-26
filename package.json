@@ -44,7 +44,7 @@
   "devDependencies": {
     "@rescript/react": "^0.15.0",
     "happy-dom": "^21.0.1",
-    "radix-ui": "^1.8.1",
+    "radix-ui": "^1.10.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "rescript": "^12.3.1",
