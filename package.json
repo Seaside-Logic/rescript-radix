@@ -1,6 +1,6 @@
 {
   "name": "rescript-radix",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "ReScript React bindings for Radix Primitives",
   "license": "MIT",
   "author": "Seaside Logic",

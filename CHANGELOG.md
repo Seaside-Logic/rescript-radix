@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-25)
 
 - **Requires radix-ui 1.10 or later** (was 1.8).
 - Added `autoFocus` to `OneTimePasswordField.Input`. Pass it to the first `Input` to focus the field on mount; `autoFocus` on `Root` does not focus it.
