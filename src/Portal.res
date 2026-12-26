@@ -11,3 +11,9 @@ module Root = {
     ~children: React.element=?,
   ) => React.element = "Root"
 }
+
+/** Sets the default container for every portal below it that has no `container` of its own. */
+module Provider = {
+  @module("radix-ui") @scope("Portal") @react.component
+  external make: (~container: Dom.element=?, ~children: React.element=?) => React.element = "Provider"
+}

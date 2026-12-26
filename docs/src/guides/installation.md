@@ -29,7 +29,7 @@ The bindings are tested against:
 | rescript | 12.3 |
 | @rescript/react | 0.15 |
 | react | 19.2 |
-| radix-ui | 1.8 |
+| radix-ui | 1.10 |
 
 Bindings import from the unified `radix-ui` package. The per-primitive `@radix-ui/react-*` packages are not used.
 

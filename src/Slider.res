@@ -15,6 +15,7 @@ module Root = {
     ~orientation: Shared.orientation=?,
     ~dir: Shared.direction=?,
     ~inverted: bool=?,
+    ~thumbAlignment: [#"edge-proportional" | #edge | #center]=?,
     ~disabled: bool=?,
     ~name: string=?,
     ~form: string=?,
@@ -41,6 +42,7 @@ module Track = {
 module Range = {
   @module("radix-ui") @scope("Slider") @react.component
   external make: (
+    ~origin: float=?,
     ~asChild: bool=?,
     ~className: string=?,
     ~style: ReactDOM.Style.t=?,

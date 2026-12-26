@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- **Requires radix-ui 1.10 or later** (was 1.8).
+- Added `autoFocus` to `OneTimePasswordField.Input`. Pass it to the first `Input` to focus the field on mount; `autoFocus` on `Root` does not focus it.
+- Added `collisionStrategy` to the `Content` of Popover, Tooltip, HoverCard, DropdownMenu, ContextMenu, Menubar and Select, and to menu `SubContent`. Its type is `Radix.Shared.collisionStrategy`.
+- Added `loopFocus` to `Popover.Content`.
+- Added `thumbAlignment` to `Slider.Root` and `origin` to `Slider.Range`.
+- Added `Portal.Provider`, which sets the default container for the portals below it.
+
 ## 0.1.0 (2026-10-15)
 
 First release.

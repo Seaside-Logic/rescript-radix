@@ -328,8 +328,8 @@ let all = [
     title: "Portal",
     kind: Utility,
     description: "Renders a React subtree in a different part of the DOM.",
-    parts: ["Root"],
-    notes: `Renders into \`document.body\` unless you pass a \`container\`.
+    parts: ["Root", "Provider"],
+    notes: `Renders into \`document.body\` unless you pass a \`container\`. Use \`Provider\` to set a default container for every portal below it.
 
 \`\`\`rescript
 <Radix.Portal.Root> {React.string("Rendered at the end of body")} </Radix.Portal.Root>

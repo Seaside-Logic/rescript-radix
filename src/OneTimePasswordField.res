@@ -2,8 +2,7 @@
 
 Radix ships this as `unstable_OneTimePasswordField`; its API may change between minor versions.
 
-To focus the field on mount, pass `autoFocus` to the first `Input`, not to `Root`. This needs radix-ui 1.10 or later;
-earlier versions ignore it. */
+To focus the field on mount, pass `autoFocus` to the first `Input`, not to `Root`. */
 
 module Root = {
   @module("radix-ui") @scope("unstable_OneTimePasswordField") @react.component

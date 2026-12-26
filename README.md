@@ -100,7 +100,7 @@ The package ships ReScript source and is compiled by your project. Tested agains
 | rescript        | 12.3    |
 | @rescript/react | 0.15    |
 | react           | 19.2    |
-| radix-ui        | 1.8     |
+| radix-ui        | 1.10    |
 
 Bindings import from the unified `radix-ui` package (`import * as RadixUi from "radix-ui"; RadixUi.Dialog.Root`). The per-primitive `@radix-ui/react-*` packages are not referenced directly.
 
@@ -159,8 +159,9 @@ The tests check the bindings, not Radix's behavior:
 
 - `test/Smoke_test.res` server-renders each primitive. It catches wrong module or export names and props that serialize incorrectly.
 - `test/Callbacks_test.res` mounts primitives in happy-dom, fires DOM events through `test/Browser.res`, and asserts that each callback receives a correctly typed value (for example, `onCheckedChange` yields `Bool(true)` rather than a raw JS value).
+- `test/Props_test.res` checks props whose effect shows in the DOM or in focus rather than through a callback.
 
-To add or extend a part, read its props in `node_modules/@radix-ui/react-<name>/dist/index.d.mts`, bind them in `src/<Name>.res` following the pattern in `src/Dialog.res`, and add a case to `test/Smoke_test.res`. If a callback passes a value shape not yet covered in `test/Callbacks_test.res` (a new variant, record, or array type), add an interaction test there too.
+To add or extend a part, read its props in `node_modules/@radix-ui/react-<name>/dist/<name>.d.mts`, bind them in `src/<Name>.res` following the pattern in `src/Dialog.res`, and add a case to `test/Smoke_test.res`. If a callback passes a value shape not yet covered in `test/Callbacks_test.res` (a new variant, record, or array type), add an interaction test there too.
 
 ### Documentation site
 

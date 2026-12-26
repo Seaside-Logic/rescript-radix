@@ -6,7 +6,7 @@ let summary = "Unofficial ReScript React bindings for Radix Primitives: Radix's 
 
 let details = `Key facts for writing code against these bindings:
 
-- Install with \`npm install rescript-radix radix-ui\` and add \`"rescript-radix"\` to \`dependencies\` in \`rescript.json\`. Requires rescript 12, @rescript/react 0.15, react 19, radix-ui 1.8.
+- Install with \`npm install rescript-radix radix-ui\` and add \`"rescript-radix"\` to \`dependencies\` in \`rescript.json\`. Requires rescript 12, @rescript/react 0.15, react 19, radix-ui 1.10.
 - Every primitive is a module under the \`Radix\` namespace and its parts are submodules: \`<Radix.Dialog.Root>\`, \`<Radix.Dialog.Trigger>\`. Part names match Radix's.
 - \`open\` and \`type\` are ReScript keywords, so those props are \`open_\` and \`type_\`. \`aria-label\` is \`ariaLabel\`.
 - Finite string props are polymorphic variants: \`side=#bottom\`, \`orientation=#vertical\`, \`dir=#rtl\`.

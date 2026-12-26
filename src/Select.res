@@ -76,6 +76,7 @@ module Content = {
     ~arrowPadding: int=?,
     ~avoidCollisions: bool=?,
     ~collisionPadding: int=?,
+    ~collisionStrategy: Shared.collisionStrategy=?,
     ~sticky: Shared.sticky=?,
     ~hideWhenDetached: bool=?,
     ~onCloseAutoFocus: Dom.event => unit=?,

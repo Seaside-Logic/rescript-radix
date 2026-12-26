@@ -37,7 +37,7 @@
   },
   "peerDependencies": {
     "@rescript/react": "^0.15.0",
-    "radix-ui": "^1.8.0",
+    "radix-ui": "^1.10.0",
     "react": "^19.0.0",
     "rescript": "^12.0.0"
   },

@@ -49,6 +49,7 @@ module Content = {
     ~arrowPadding: int=?,
     ~avoidCollisions: bool=?,
     ~collisionPadding: int=?,
+    ~collisionStrategy: Shared.collisionStrategy=?,
     ~sticky: Shared.sticky=?,
     ~hideWhenDetached: bool=?,
     ~onEscapeKeyDown: Dom.keyboardEvent => unit=?,
