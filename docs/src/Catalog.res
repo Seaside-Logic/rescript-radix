@@ -36,6 +36,8 @@ let menuParts = [
 
 let dismissNote = `Dismissal callbacks such as \`onInteractOutside\` receive a \`Radix.Shared.dismissEvent\`. Call \`Radix.Shared.preventDefault\` on it to keep the content open.`
 
+let shiftNote = `With \`collisionStrategy=#shift\`, leave room on the preferred \`side\`. If the content slides over its own trigger, a mouse click opens the menu under the pointer, and releasing the button selects the item there. The default, \`#flip\`, moves the content to the opposite side instead.`
+
 let all = [
   {
     name: "Accordion",
@@ -113,7 +115,7 @@ let all = [
     description: "A menu of actions or options, opened by a button.",
     parts: menuParts,
     demo: <DropdownMenuDemo />,
-    notes: dismissNote,
+    notes: `${dismissNote}\n\n${shiftNote}`,
   },
   {
     name: "Form",
@@ -147,6 +149,7 @@ let all = [
     description: "A visually persistent menu, as in desktop applications.",
     parts: ["Root", "Menu", "Trigger", ...menuParts->Array.filter(part => part != "Root" && part != "Trigger")],
     demo: <MenubarDemo />,
+    notes: shiftNote,
   },
   {
     name: "NavigationMenu",
